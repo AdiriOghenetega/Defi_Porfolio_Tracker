@@ -11,14 +11,14 @@ export const Header: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   
   const navigationItems = [
-    { name: 'Overview', href: '#overview', icon: '📊' },
-    { name: 'Positions', href: '#positions', icon: '💎' },
-    { name: 'Tokens', href: '#tokens', icon: '🪙' },
+    { name: 'Overview', href: '#overview' },
+    { name: 'Positions', href: '#positions' },
+    { name: 'Tokens', href: '#tokens' },
   ];
   
   return (
-    <header className="sticky top-0 z-50 bg-white/70 dark:bg-gray-900/80 backdrop-blur-sm border-b border-white/20 dark:border-gray-700/30 shadow-lg">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 bg-white/50 dark:bg-gray-900/80 backdrop-blur-sm ">
+      <div className="w-full px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           {/* Logo and Brand */}
           <div className="flex items-center space-x-4">
@@ -50,9 +50,6 @@ export const Header: React.FC = () => {
                       href={item.href}
                       className="px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white rounded-lg hover:bg-white dark:hover:bg-gray-700 transition-all duration-200 flex items-center space-x-2 group"
                     >
-                      <span className="group-hover:scale-110 transition-transform duration-200">
-                        {item.icon}
-                      </span>
                       <span>{item.name}</span>
                     </a>
                   ))}
@@ -123,7 +120,6 @@ export const Header: React.FC = () => {
                   className="flex items-center space-x-3 px-4 py-3 text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors"
                   onClick={() => setMobileMenuOpen(false)}
                 >
-                  <span className="text-lg">{item.icon}</span>
                   <span className="font-medium">{item.name}</span>
                 </a>
               ))}
